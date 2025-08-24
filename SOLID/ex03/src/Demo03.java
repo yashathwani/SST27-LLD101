@@ -1,6 +1,7 @@
 public class Demo03 {
     public static void main(String[] args) {
-        System.out.println(new ShippingCostCalculator().cost(new Shipment("EXPRESS", 2.0)));
+        Shipment standard = new Standard(2);
+        ShippingCostCalculator ans = new ShippingCostCalculator(standard);
+        System.out.println(ans.cost());
     }
 }
- 
