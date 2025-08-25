@@ -1,4 +1,9 @@
 public class Payment {
-    String provider; double amount;
-    Payment(String p, double a){ provider=p; amount=a; }
+    double amount;
+    PaymentProvider provider;
+
+    public Payment(double amount, PaymentProvider provider) {
+        this.amount = amount;
+        this.provider = provider;
+    }
 }
