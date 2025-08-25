@@ -1,4 +1,3 @@
-
 public class PaymentService {
     String pay(Payment p){
         switch (p.provider) {
